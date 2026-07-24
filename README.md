@@ -53,11 +53,8 @@ Backend Developer focused on Python, Django and scalable web applications.
 ### Clinic Management System
 System focused on scheduling, attendance management and financial tracking for therapy clinics.
 
-### Projeto V
-Game-inspired web platform focused on scalable backend architecture and API-driven systems.
-
 ---
 
 ## Contact
 
-- LinkedIn: coming soon
+- LinkedIn: www.linkedin.com/in/henrique-araujo-9920a9160
